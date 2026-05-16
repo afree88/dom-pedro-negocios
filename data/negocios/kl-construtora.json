@@ -1,0 +1,17 @@
+{
+  "nome": "KL Construtora",
+  "tagline": "Construção, Reformas & Financiamento",
+  "emoji": "🏗️",
+  "categoria": "construcao",
+  "cor": "orange",
+  "subcategorias": ["Construções", "Reformas", "Projetos", "Financiamento Caixa", "Materiais"],
+  "descricao": "Construtora local especializada em obras residenciais, reformas e financiamentos pela Caixa Econômica. Atuou na construção da Igreja Matriz e diversas obras particulares em Dom Pedro.",
+  "endereco": "Centro, Dom Pedro-MA",
+  "whatsapp": "5599991606555",
+  "instagram": "kl_construtora_ltd",
+  "fundado": "2023",
+  "responsavel": "Kleber Lima",
+  "extra": "",
+  "status": "ativo",
+  "parcerias": false
+}

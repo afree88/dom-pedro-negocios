@@ -1,0 +1,17 @@
+{
+  "nome": "Audácia",
+  "tagline": "Loja de Calçados & Acessórios Femininos",
+  "emoji": "👠",
+  "categoria": "moda",
+  "cor": "purple",
+  "subcategorias": ["Sandálias", "Sapatilhas", "Rasteirinhas", "Bolsas"],
+  "descricao": "Loja especializada em calçados e acessórios femininos das melhores marcas do Brasil. Estilo, elegância e qualidade no Centro de Dom Pedro.",
+  "endereco": "Av. Gonçalves Dias, 408 – Centro",
+  "whatsapp": "5599991495507",
+  "instagram": "audacia_dp",
+  "fundado": "2019",
+  "responsavel": "",
+  "extra": "Marcas: Anacapri, Schutz e outras",
+  "status": "ativo",
+  "parcerias": false
+}

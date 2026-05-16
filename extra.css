@@ -1,0 +1,92 @@
+/* ── CARD HIDDEN (filter) ── */
+.biz-card.hidden { display: none; }
+
+/* ── SKELETON LOADING ── */
+.card-skeleton {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 20px;
+  height: 420px;
+  animation: shimmer 1.5s infinite;
+  background: linear-gradient(90deg,
+    rgba(255,255,255,.04) 25%,
+    rgba(255,255,255,.09) 50%,
+    rgba(255,255,255,.04) 75%);
+  background-size: 200% 100%;
+}
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── FORM SECTION ── */
+.form-section { padding: 5rem 0; }
+.form-card {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  max-width: 720px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+.form-card::before {
+  content: '';
+  position: absolute; top: -60px; right: -60px;
+  width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(124,58,237,.15), transparent 70%);
+  pointer-events: none;
+}
+.update-form { display: flex; flex-direction: column; gap: 1.1rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+.form-group { display: flex; flex-direction: column; gap: .4rem; }
+.form-label { font-size: .83rem; font-weight: 600; color: #94a3b8; }
+.form-input {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 10px;
+  padding: .75rem 1rem;
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+  font-size: .9rem;
+  outline: none;
+  transition: border-color .2s, background .2s;
+  width: 100%;
+}
+.form-input::placeholder { color: #475569; }
+.form-input:focus { border-color: #7c3aed; background: rgba(124,58,237,.08); }
+.form-select { cursor: pointer; appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right .9rem center;
+}
+.form-select option { background: #13131f; color: #e2e8f0; }
+.form-textarea { resize: vertical; min-height: 110px; }
+.form-check-group { margin-top: .25rem; }
+.form-check-label {
+  display: flex; align-items: flex-start; gap: .6rem;
+  cursor: pointer; color: #64748b; font-size: .85rem;
+}
+.form-check {
+  width: 17px; height: 17px; flex-shrink: 0; margin-top: 1px;
+  accent-color: #7c3aed; cursor: pointer;
+}
+.form-submit { align-self: flex-start; margin-top: .5rem; }
+
+/* ── FORM SUCCESS ── */
+.form-success {
+  text-align: center; padding: 2rem;
+  background: rgba(34,197,94,.08);
+  border: 1px solid rgba(34,197,94,.25);
+  border-radius: 16px; margin-bottom: 1.5rem;
+}
+.form-success.hidden { display: none; }
+.form-success-icon { font-size: 2.5rem; display: block; margin-bottom: .75rem; }
+.form-success h3 { color: #4ade80; margin-bottom: .4rem; }
+.form-success p { color: #64748b; font-size: .88rem; }
+
+/* ── CTA ADMIN LINK ── */
+.cta-note { color: #64748b; font-size: .82rem; margin-top: 1rem; }
+.cta-admin-link { color: #a855f7; font-weight: 600; }
+.cta-admin-link:hover { text-decoration: underline; }

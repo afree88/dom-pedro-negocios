@@ -1,0 +1,82 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Permite que o admin faça upload de imagens
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: "pt"
+
+collections:
+  # ── Negócios (pasta com um JSON por negócio) ──
+  - name: "negocios"
+    label: "Negócios"
+    label_singular: "Negócio"
+    folder: "data/negocios"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    summary: "{{nome}} — {{categoria}}"
+    fields:
+      - { label: "Nome do Negócio",  name: "nome",      widget: "string" }
+      - { label: "Tagline curta",    name: "tagline",   widget: "string" }
+      - { label: "Emoji / Ícone",    name: "emoji",     widget: "string", hint: "Ex: 👠 🏗️ 🍕" }
+      - label: "Categoria"
+        name: "categoria"
+        widget: "select"
+        options:
+          - { label: "Moda & Calçados",      value: "moda" }
+          - { label: "Construção Civil",     value: "construcao" }
+          - { label: "Alimentação",          value: "alimentacao" }
+          - { label: "Serviços Gerais",      value: "servicos" }
+          - { label: "Saúde & Bem-estar",    value: "saude" }
+          - { label: "Educação",             value: "educacao" }
+          - { label: "Tecnologia",           value: "tecnologia" }
+          - { label: "Outros",               value: "outros" }
+      - label: "Cor do Card"
+        name: "cor"
+        widget: "select"
+        options:
+          - { label: "Roxo (padrão)",  value: "purple" }
+          - { label: "Laranja/Âmbar",  value: "orange" }
+          - { label: "Azul",           value: "blue" }
+          - { label: "Verde",          value: "green" }
+          - { label: "Rosa",           value: "pink" }
+          - { label: "Ciano",          value: "teal" }
+      - label: "Subcategorias"
+        name: "subcategorias"
+        widget: "list"
+        allow_add: true
+        hint: "Ex: Sandálias, Bolsas…"
+      - { label: "Descrição",          name: "descricao",    widget: "text" }
+      - { label: "Endereço",           name: "endereco",     widget: "string" }
+      - { label: "WhatsApp (só números, ex: 5599999990000)", name: "whatsapp", widget: "string" }
+      - { label: "Instagram (sem @)", name: "instagram",    widget: "string" }
+      - { label: "Fundado em",         name: "fundado",      widget: "string" }
+      - { label: "Responsável",        name: "responsavel",  widget: "string", required: false }
+      - { label: "Info Extra (marcas, parceiros…)", name: "extra", widget: "string", required: false }
+      - label: "Status"
+        name: "status"
+        widget: "select"
+        options:
+          - { label: "Ativo",    value: "ativo" }
+          - { label: "Inativo",  value: "inativo" }
+        default: "ativo"
+      - { label: "Aberto a parcerias?", name: "parcerias", widget: "boolean", default: false }
+
+  # ── Configurações Gerais do Site ──
+  - name: "config"
+    label: "Configurações do Site"
+    files:
+      - label: "Informações Gerais"
+        name: "site"
+        file: "data/site.json"
+        fields:
+          - { label: "Nome da Cidade", name: "cidade",   widget: "string", default: "Dom Pedro" }
+          - { label: "Estado",          name: "estado",   widget: "string", default: "MA" }
+          - { label: "Subtítulo Hero",  name: "heroSub",  widget: "text" }
+          - { label: "Sobre (parágrafo 1)", name: "sobre1", widget: "text" }
+          - { label: "Sobre (parágrafo 2)", name: "sobre2", widget: "text" }
